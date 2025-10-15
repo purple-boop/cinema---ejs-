@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Movies</title>
+</head>
+<body>
+    <h1>Now Showing</h1>
+    <% for (let movie of movies) { %>
+        <div>
+            <h3><%= movie.title %></h3>
+            <img src="<%= movie.image %>" alt="<%= movie.title %>" width="200">
+        </div>
+    <% } %>
+</body>
+</html>
